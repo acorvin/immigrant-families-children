@@ -1,0 +1,105 @@
+fips,state,measure,ages,estimate_pct,margin_of_error_90_pts,children_sampled,status,source,year
+00,United States,Children with a foreign-born parent in the home,0-17,25.13,0.15,632756,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+00,United States,Children with a foreign-born parent in the home,0-5,23.46,0.22,183860,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+01,Alabama,Children with a foreign-born parent in the home,0-17,9.26,0.73,9801,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+01,Alabama,Children with a foreign-born parent in the home,0-5,9.39,1.21,2864,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+02,Alaska,Children with a foreign-born parent in the home,0-17,11.22,2.13,1677,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+02,Alaska,Children with a foreign-born parent in the home,0-5,12.2,3.68,449,wide,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+04,Arizona,Children with a foreign-born parent in the home,0-17,24.64,1.0,13536,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+04,Arizona,Children with a foreign-born parent in the home,0-5,22.7,1.59,3737,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+05,Arkansas,Children with a foreign-born parent in the home,0-17,12.16,0.9,6268,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+05,Arkansas,Children with a foreign-born parent in the home,0-5,11.23,1.36,1868,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+06,California,Children with a foreign-born parent in the home,0-17,42.81,0.51,71670,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+06,California,Children with a foreign-born parent in the home,0-5,35.94,0.83,20124,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+08,Colorado,Children with a foreign-born parent in the home,0-17,21.09,1.18,11386,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+08,Colorado,Children with a foreign-born parent in the home,0-5,20.54,1.67,3281,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+09,Connecticut,Children with a foreign-born parent in the home,0-17,29.22,1.64,6570,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+09,Connecticut,Children with a foreign-born parent in the home,0-5,27.07,2.38,1996,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+10,Delaware,Children with a foreign-born parent in the home,0-17,24.53,3.13,1506,wide,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+10,Delaware,Children with a foreign-born parent in the home,0-5,23.98,5.53,426,wide,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+11,District of Columbia,Children with a foreign-born parent in the home,0-17,25.44,4.07,919,wide,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+11,District of Columbia,Children with a foreign-born parent in the home,0-5,24.93,4.89,349,wide,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+12,Florida,Children with a foreign-born parent in the home,0-17,34.62,0.65,32726,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+12,Florida,Children with a foreign-born parent in the home,0-5,32.62,0.94,9281,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+13,Georgia,Children with a foreign-born parent in the home,0-17,21.88,0.76,21306,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+13,Georgia,Children with a foreign-born parent in the home,0-5,21.57,1.3,6018,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+15,Hawaii,Children with a foreign-born parent in the home,0-17,24.09,2.22,2714,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+15,Hawaii,Children with a foreign-born parent in the home,0-5,24.7,3.93,745,wide,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+16,Idaho,Children with a foreign-born parent in the home,0-17,12.43,1.39,4640,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+16,Idaho,Children with a foreign-born parent in the home,0-5,12.3,2.32,1309,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+17,Illinois,Children with a foreign-born parent in the home,0-17,25.45,0.76,24170,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+17,Illinois,Children with a foreign-born parent in the home,0-5,22.82,1.29,7132,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+18,Indiana,Children with a foreign-born parent in the home,0-17,14.3,0.83,14223,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+18,Indiana,Children with a foreign-born parent in the home,0-5,14.64,1.4,4259,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+19,Iowa,Children with a foreign-born parent in the home,0-17,11.48,1.17,6719,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+19,Iowa,Children with a foreign-born parent in the home,0-5,12.45,1.91,2033,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+20,Kansas,Children with a foreign-born parent in the home,0-17,14.66,1.28,6353,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+20,Kansas,Children with a foreign-born parent in the home,0-5,16.44,2.16,1899,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+21,Kentucky,Children with a foreign-born parent in the home,0-17,8.99,0.77,9270,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+21,Kentucky,Children with a foreign-born parent in the home,0-5,10.46,1.46,2793,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+22,Louisiana,Children with a foreign-born parent in the home,0-17,8.49,0.68,8751,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+22,Louisiana,Children with a foreign-born parent in the home,0-5,8.05,0.92,2582,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+23,Maine,Children with a foreign-born parent in the home,0-17,9.34,1.7,2152,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+23,Maine,Children with a foreign-born parent in the home,0-5,12.14,2.82,624,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+24,Maryland,Children with a foreign-born parent in the home,0-17,32.01,1.18,11771,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+24,Maryland,Children with a foreign-born parent in the home,0-5,30.75,1.53,3471,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+25,Massachusetts,Children with a foreign-born parent in the home,0-17,31.92,1.2,12228,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+25,Massachusetts,Children with a foreign-born parent in the home,0-5,32.32,1.9,3585,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+26,Michigan,Children with a foreign-born parent in the home,0-17,14.34,0.75,18755,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+26,Michigan,Children with a foreign-born parent in the home,0-5,13.88,1.3,5496,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+27,Minnesota,Children with a foreign-born parent in the home,0-17,20.11,1.31,11955,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+27,Minnesota,Children with a foreign-born parent in the home,0-5,19.64,2.06,3450,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+28,Mississippi,Children with a foreign-born parent in the home,0-17,5.21,0.66,5618,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+28,Mississippi,Children with a foreign-born parent in the home,0-5,5.09,1.44,1610,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+29,Missouri,Children with a foreign-born parent in the home,0-17,9.56,0.8,13036,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+29,Missouri,Children with a foreign-born parent in the home,0-5,10.04,1.31,3841,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+30,Montana,Children with a foreign-born parent in the home,0-17,3.57,1.17,2183,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+30,Montana,Children with a foreign-born parent in the home,0-5,4.42,2.55,600,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+31,Nebraska,Children with a foreign-born parent in the home,0-17,18.34,1.83,4513,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+31,Nebraska,Children with a foreign-born parent in the home,0-5,16.83,2.3,1354,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+32,Nevada,Children with a foreign-born parent in the home,0-17,34.75,1.65,5546,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+32,Nevada,Children with a foreign-born parent in the home,0-5,30.46,2.65,1498,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+33,New Hampshire,Children with a foreign-born parent in the home,0-17,10.46,1.93,2141,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+33,New Hampshire,Children with a foreign-born parent in the home,0-5,7.91,2.49,593,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+34,New Jersey,Children with a foreign-born parent in the home,0-17,41.35,0.9,17813,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+34,New Jersey,Children with a foreign-born parent in the home,0-5,39.71,1.43,5371,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+35,New Mexico,Children with a foreign-born parent in the home,0-17,18.8,2.3,3719,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+35,New Mexico,Children with a foreign-born parent in the home,0-5,15.11,2.9,1017,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+36,New York,Children with a foreign-born parent in the home,0-17,35.72,0.74,36037,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+36,New York,Children with a foreign-born parent in the home,0-5,33.47,1.18,10858,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+37,North Carolina,Children with a foreign-born parent in the home,0-17,20.8,0.66,20290,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+37,North Carolina,Children with a foreign-born parent in the home,0-5,19.37,1.26,6064,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+38,North Dakota,Children with a foreign-born parent in the home,0-17,8.98,2.55,1730,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+38,North Dakota,Children with a foreign-born parent in the home,0-5,6.72,3.12,529,wide,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+39,Ohio,Children with a foreign-born parent in the home,0-17,10.44,0.51,23180,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+39,Ohio,Children with a foreign-born parent in the home,0-5,10.63,0.8,7075,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+40,Oklahoma,Children with a foreign-born parent in the home,0-17,14.42,0.98,8335,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+40,Oklahoma,Children with a foreign-born parent in the home,0-5,14.43,1.64,2425,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+41,Oregon,Children with a foreign-born parent in the home,0-17,20.64,1.16,7520,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+41,Oregon,Children with a foreign-born parent in the home,0-5,20.05,1.86,2056,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+42,Pennsylvania,Children with a foreign-born parent in the home,0-17,15.14,0.82,23352,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+42,Pennsylvania,Children with a foreign-born parent in the home,0-5,14.86,1.19,6962,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+44,Rhode Island,Children with a foreign-born parent in the home,0-17,30.05,3.51,1512,wide,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+44,Rhode Island,Children with a foreign-born parent in the home,0-5,31.1,4.92,465,wide,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+45,South Carolina,Children with a foreign-born parent in the home,0-17,13.46,0.96,10070,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+45,South Carolina,Children with a foreign-born parent in the home,0-5,12.12,1.49,2961,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+46,South Dakota,Children with a foreign-born parent in the home,0-17,8.11,1.99,2129,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+46,South Dakota,Children with a foreign-born parent in the home,0-5,7.95,2.14,611,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+47,Tennessee,Children with a foreign-born parent in the home,0-17,13.75,0.71,14232,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+47,Tennessee,Children with a foreign-born parent in the home,0-5,13.58,1.19,4244,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+48,Texas,Children with a foreign-born parent in the home,0-17,32.48,0.47,59785,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+48,Texas,Children with a foreign-born parent in the home,0-5,30.62,0.82,16794,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+49,Utah,Children with a foreign-born parent in the home,0-17,17.41,1.37,9513,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+49,Utah,Children with a foreign-born parent in the home,0-5,17.62,2.12,2630,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+50,Vermont,Children with a foreign-born parent in the home,0-17,7.38,2.32,1114,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+50,Vermont,Children with a foreign-born parent in the home,0-5,10.45,5.67,302,wide,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+51,Virginia,Children with a foreign-born parent in the home,0-17,24.75,0.76,16869,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+51,Virginia,Children with a foreign-born parent in the home,0-5,23.22,1.39,5024,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+53,Washington,Children with a foreign-born parent in the home,0-17,30.59,1.0,15361,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+53,Washington,Children with a foreign-born parent in the home,0-5,29.63,1.69,4549,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+54,West Virginia,Children with a foreign-born parent in the home,0-17,3.1,0.67,3235,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+54,West Virginia,Children with a foreign-born parent in the home,0-5,3.7,1.34,923,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+55,Wisconsin,Children with a foreign-born parent in the home,0-17,12.34,0.96,11554,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+55,Wisconsin,Children with a foreign-born parent in the home,0-5,10.12,1.38,3359,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+56,Wyoming,Children with a foreign-born parent in the home,0-17,6.85,1.77,1303,ok,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
+56,Wyoming,Children with a foreign-born parent in the home,0-5,8.55,3.62,374,wide,"U.S. Census Bureau, 2024 ACS 1-year PUMS",2024
