@@ -23,13 +23,13 @@ export const LEGENDS = {
 export function describe(step, shown, stateName) {
   return [
     "A town at dusk. One hundred windows are lit, each standing for one in every hundred children in the United States.",
-    "One lit window has a thin ring around it. It is an illustration, not a real child.",
+    "One lit window has a thin ring around it. It is an illustration and doesn't stand for a real child.",
     "Inside the window is a kitchen. A parent stirs a pot and tastes from the spoon, a child colors at a table, and a cat sleeps on the rug.",
     "Back in the town, twenty-six of the one hundred windows glow rose. They stand for children with at least one parent born in another country. The ringed window is one of them.",
     "Of the twenty-six rose windows, twenty-three belong to US citizens. Three, drawn with a dotted outline, belong to children who are not citizens.",
-    "Two apartment blocks, each with one hundred windows. In the first, every child is a citizen with citizen parents, and five windows are pale because those children had no health insurance in 2024. In the second, every child is a citizen with a noncitizen parent, and nine are pale. The figures describe a difference, not its cause.",
+    "There are two apartment blocks, each with one hundred windows. In the first, every child is a citizen with citizen parents, and five windows are pale because those children had no health insurance in 2024. In the second, every child is a citizen with a noncitizen parent, and nine are pale. The figures show a difference and don't say what causes it.",
     "The town has " + shown + " rose windows out of one hundred for " + stateName + ".",
-    "The curtains in the window are drawn. A survey of this kind counts children, birthplaces, citizenship and insurance, and can't show what any one family's life is like. State estimates carry margins of error, and a difference between groups isn't proof of its cause.",
-    "The town again, with the followed window ringed. Sources are listed below, along with a link to the data table."
+    "The curtains in the window are drawn. A survey of this kind counts children, birthplaces, citizenship and insurance, and can't show what any one family's life is like. State estimates have margins of error, and a difference between groups isn't proof of its cause.",
+    "This is the town again, with the followed window ringed. The sources are listed below, along with a link to the data table."
   ][step];
 }

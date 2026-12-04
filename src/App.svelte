@@ -96,13 +96,13 @@
         <p class="kicker">alexcorvin.io</p>
         <h1>One in Four</h1>
         <p>It's dusk in a town of one hundred windows, and every one of them is lit. Each window stands for one child out of every hundred growing up in the United States.</p>
-        <p class="cue">Keep scrolling. We're going to knock on one of those windows.</p>
+        <p class="cue">Keep scrolling, and we'll knock on one of those windows.</p>
       </div>
     </section>
     <section class="step">
       <div class="card" style={style(1)}>
         <h2>Let's follow one window</h2>
-        <p>See the thin ring around this one? We'll follow it all the way inside. It isn't a real child. It's an illustration, there to help us picture what the numbers look like from inside one home.</p>
+        <p>See the thin ring around this one? We'll follow it all the way inside. This window is an illustration and doesn't stand for a real child. We're using it to picture what the numbers look like from inside one home.</p>
       </div>
     </section>
     <section class="step">
@@ -120,22 +120,22 @@
     </section>
     <section class="step">
       <div class="card" style={style(4)}>
-        <h2>Most of them were born here</h2>
-        <p>Of those 26 children, 23 are US citizens. Twelve have a parent who isn't a citizen and eleven have a parent who's become one. The other three, drawn with a dotted outline, aren't citizens themselves.</p>
+        <h2>Most of them are citizens</h2>
+        <p>Of those 26 children, 23 are US citizens. Twelve have at least one parent who isn't a citizen, and eleven have a parent who's become one. The other three, drawn with a dotted outline, aren't citizens themselves.</p>
         <p class="src">Source: KFF, same survey and ages.</p>
       </div>
     </section>
     <section class="step">
       <div class="card" style={style(5)}>
-        <h2>A check-up on coverage</h2>
+        <h2>Health insurance in two blocks</h2>
         <p>Let's walk down the street to two more blocks, each with a hundred windows. In the first, every child is a citizen with citizen parents. In the second, every child is a citizen with at least one noncitizen parent. A pale window means a child who didn't have health insurance in 2024: 5 in 100 in the first block, 9 in 100 in the second.</p>
-        <p>Most children in both blocks had coverage. The numbers describe a difference, and they can't tell us why it's there.</p>
+        <p>Most children in both blocks had coverage. The numbers show a difference between the blocks, but they can't tell us what causes it.</p>
         <p class="src">Source: KFF, same survey and ages.</p>
       </div>
     </section>
     <section class="step" id="states">
       <div class="card wide" style={style(6)}>
-        <h2>Now step back and change the town</h2>
+        <h2>Change the town to any state</h2>
         <p>The share isn't the same everywhere. Choose a state and the town redraws itself with that state's number of rose windows. The window we're following stays right where it is.</p>
         <div class="controls">
           <label for="state">State</label>
@@ -149,7 +149,7 @@
         </p>
         <p class="readout" aria-live="polite">
           {#if measure && measure.pct != null}
-            <b>{state.name}</b>: about <b>{Math.round(measure.pct)}</b> in 100 children ({ages}) have a foreign-born parent in the home. Exact estimate {measure.pct.toFixed(1)}%, margin of error plus or minus {measure.moe.toFixed(1)} points.
+            <b>{state.name}</b>: about <b>{Math.round(measure.pct)}</b> in 100 children ({ages}) have a foreign-born parent in the home. Exact estimate {measure.pct.toFixed(1)}%, margin of error plus or minus {(Math.round(measure.moe * 10 + 1e-9) / 10).toFixed(1)} points.
           {:else}
             <b>{state.name}</b>: not enough sampled children to show a reliable figure.
           {/if}
@@ -164,19 +164,17 @@
     </section>
     <section class="step">
       <div class="card" style={style(7)}>
-        <h2>What the numbers can't see</h2>
-        <p>The curtains are drawn now, and that's a fair picture of what a survey like this can't do. It counts children, where their parents were born, citizenship and insurance. It can't tell us what a family's evening is like, why they came, or how any one of these children feels about home.</p>
-        <p>The figures carry some uncertainty, too. Each state's estimate comes from a sample, so small states have wider margins of error, and a state is left blank when too few children were sampled to say anything reliable. The state figures also count only children who live with a parent.</p>
-        <p>And a difference between two groups, like the insurance rates, isn't proof of what causes it.</p>
+        <h2>What the data can't show</h2>
+        <p>The curtains are drawn now. A survey like this counts children, where their parents were born, citizenship and insurance, but it can't tell us what a family's evening is like, why they came, or how any one of these children feels about home.</p>
+        <p>Each state's estimate comes from a sample, so small states have wider margins of error, and a state is left blank when too few children were sampled to give a reliable figure. The state figures also count only children who live with a parent.</p>
+        <p>A difference between two groups, such as the insurance rates, doesn't prove what causes it.</p>
       </div>
     </section>
     <section class="step last">
       <div class="card wide" style={style(8)}>
         <h2>Where the numbers come from</h2>
-        <p class="src">National figures, ages 0 to 18</p>
-        <p>KFF, <a href="https://www.kff.org/racial-equity-and-health-policy/children-of-immigrants-key-facts-on-health-coverage-and-care/">Children in Immigrant Families: Key Facts on Health Coverage and Care</a>, May 2026, based on the 2024 American Community Survey.</p>
-        <p class="src">State figures, ages 0 to 17</p>
-        <p>U.S. Census Bureau, <a href="https://www.census.gov/programs-surveys/acs/microdata.html">2024 American Community Survey 1-year Public Use Microdata Sample</a>, children who live with a parent. Margins of error come from the Census Bureau's replicate weights.</p>
+        <p>The national figures cover ages 0 to 18. They come from KFF, <a href="https://www.kff.org/racial-equity-and-health-policy/children-of-immigrants-key-facts-on-health-coverage-and-care/">Children in Immigrant Families: Key Facts on Health Coverage and Care</a>, May 2026, which is based on the 2024 American Community Survey.</p>
+        <p>The state figures cover ages 0 to 17. They come from the U.S. Census Bureau's <a href="https://www.census.gov/programs-surveys/acs/microdata.html">2024 American Community Survey 1-year Public Use Microdata Sample</a>, using children who live with a parent. The margins of error come from the Census Bureau's replicate weights.</p>
         <p><a class="btn" href="data/one-in-four-state-table.csv" download>Download the state table (CSV)</a></p>
         <p class="note">The followed window is illustrative and doesn't represent a real child. This is independent work with public data, and it isn't affiliated with or endorsed by KFF or the Census Bureau. The project's README explains the method and the limits in full.</p>
         <p class="note">&copy; 2026 Alex Corvin. All rights reserved.</p>

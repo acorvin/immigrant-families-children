@@ -8,7 +8,7 @@ The followed window is illustrative. It doesn't represent a real child, and the 
 
 - Every number on the page comes from the sources below. Nothing is estimated, interpolated or invented. A state with too few sampled children is shown as missing.
 - The room, the people in it and the wall chart are drawings. The wall chart is a paper copy of the town, so its rose windows are the same 26 in 100 the data gives.
-- Which windows are rose is a fixed shuffle. The drawing places no real child anywhere.
+- The rose windows sit in a fixed shuffled order, so the drawing doesn't place any real child anywhere.
 - A difference in insurance rates is not proof of its cause, and the page doesn't claim one.
 
 ## Sources and definitions
@@ -19,7 +19,7 @@ The followed window is illustrative. It doesn't represent a real child, and the 
 | Uninsured: 5% (citizen children, citizen parents), 9% (citizen children, at least one noncitizen parent) | Same | 2024 ACS 1-year | 0 to 18 | Citizen parents include US-born and naturalized parents. KFF doesn't report them separately. |
 | Share of children with a foreign-born parent, by state, and for children under 6 | U.S. Census Bureau, 2024 ACS 1-year Public Use Microdata Sample | 2024 | 0 to 17 (under 6 is 0 to 5) | Own children living with at least one parent, with at least one foreign-born parent in the home (variable `NOP`). |
 
-The two sources are never mixed in one comparison. The national story uses KFF. The state selector uses the Census microdata, including its own United States row (25.1%), which differs from KFF's 26% because the age range and the way parents are classified differ. The page explains this beside the selector.
+We never mix the two sources in one comparison. The national story uses KFF. The state selector uses the Census microdata, including its own United States row (25.1%), which differs from KFF's 26% because the age range and the way parents are classified differ. The page explains this beside the selector.
 
 KFF's brief reports state values only for the two extremes, about 3% in West Virginia and about 45% in California. The microdata give 3.1% and 42.8%. West Virginia agrees. California doesn't, and the two methods can't be reconciled from published material, so the page doesn't claim they agree.
 
@@ -64,7 +64,7 @@ npm run dev
 
 To look at the built page instead, run `npm run preview`.
 
-It works at 375 pixels and 1440 pixels wide, can be used with a keyboard, and turns off its animation when the reader prefers reduced motion. A text description of the town updates as the story moves, and the state table can be downloaded from the page.
+It works at 375 pixels and 1440 pixels wide, you can use it with a keyboard, and it turns off its animation when you've asked your device for reduced motion. A text description of the town updates as the story moves, and the state table can be downloaded from the page.
 
 ## Credits and terms
 
