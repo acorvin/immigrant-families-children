@@ -62,9 +62,16 @@ export function createTown(svg) {
     var mx = vw - 96, my = 62;
     el("circle", { cx: mx, cy: my, r: 22, fill: "#fff7dc", stroke: SEP, "stroke-width": .7 }, sky);
     el("path", { d: "M" + (mx - 10) + " " + (my - 2) + "q4 4 8 0M" + (mx + 2) + " " + (my - 2) + "q4 4 8 0M" + (mx - 5) + " " + (my + 8) + "q5 4 10 0", "class": "line" }, sky);
-    [[150, 44, 1], [vw * .45, 72, .8], [vw * .72, 30, .9]].forEach(function (c) {
-      var g = el("g", { "class": "cloud", transform: "translate(" + c[0] + "," + c[1] + ") scale(" + c[2] + ")" }, sky);
-      el("ellipse", { cx: 0, cy: 0, rx: 28, ry: 8 }, g); el("ellipse", { cx: 12, cy: -7, rx: 16, ry: 9 }, g); el("ellipse", { cx: -12, cy: -5, rx: 12, ry: 7 }, g);
+    // dusk clouds: long, soft streaks, lit warm from below, never solid white
+    var soft = el("filter", { id: "softcloud", x: "-20%", y: "-80%", width: "140%", height: "260%" }, defs);
+    el("feGaussianBlur", { stdDeviation: "2.2" }, soft);
+    [[vw * .16, 58, 1.2, 70, 0], [vw * .5, 92, .9, 90, 1], [vw * .78, 44, 1.05, 80, 2], [vw * .34, 24, .7, 110, 3]].forEach(function (c) {
+      // the position sits on an outer group, because the drift animation replaces a group's own transform
+      var pos = el("g", { transform: "translate(" + c[0].toFixed(1) + "," + c[1] + ") scale(" + c[2] + ")" }, sky);
+      var g = el("g", { "class": "cloud", filter: "url(#softcloud)", style: "--dur:" + c[3] + "s;animation-delay:-" + (c[4] * 17) + "s" }, pos);
+      [[0, 0, 46, 5, "#f0bfb8", .55], [-16, -5, 30, 4, "#f7d3c4", .5], [20, -4, 26, 3.4, "#f7d3c4", .45], [8, 5, 38, 3, "#a58cb4", .4], [-4, -9, 16, 2.6, "#fde6d2", .4]].forEach(function (s) {
+        el("ellipse", { cx: s[0], cy: s[1], rx: s[2], ry: s[3], fill: s[4], opacity: s[5] }, g);
+      });
     });
 
     var y = SKY, total = 0, lastGround = 0;

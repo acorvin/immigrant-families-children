@@ -6,7 +6,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font-family:"Geist Variab
 .skip{position:absolute;left:.5rem;top:-3rem;background:var(--ink);color:#fff;padding:.5rem .8rem;z-index:10;border-radius:4px}
 .skip:focus{top:.5rem}
 .stage{position:sticky;top:0;height:100vh;height:100svh;width:60%;margin-left:auto;padding:3svh 3vw 3svh 0;z-index:1}
-.frame{height:100%;border-radius:26px;overflow:hidden;border:1px solid var(--sepia);background:linear-gradient(#aab6dc 0%,#d6c4dc 40%,#f0cdc6 72%,#f9dcb8 100%)}
+.frame{height:100%;border-radius:26px;overflow:hidden;border:1px solid var(--sepia);background:linear-gradient(#5f6e9c 0%,#8f87b8 30%,#d4a9bd 60%,#efc3b4 82%,#f9dcb8 100%)}
 .frame svg{display:block;width:100%;height:100%}
 .steps{position:relative;z-index:2;margin-top:-100vh;margin-top:-100svh;width:40%;pointer-events:none}
 .step{min-height:135vh;min-height:135svh;padding:0 2vw 0 5vw}
@@ -42,7 +42,7 @@ footer{padding:2rem 5vw 3rem;font-family:"Geist Mono Variable",monospace;font-si
 .ring{fill:none;stroke:var(--ink);stroke-width:.9;opacity:0;transition:opacity .6s}
 .ring.on{opacity:1}
 .twinkle{animation:twinkle 3.2s ease-in-out infinite;animation-delay:var(--d,0s);fill:#fff}
-.cloud{animation:drift 60s linear infinite alternate;fill:#fff;opacity:.75}
+.cloud{animation:drift var(--dur,80s) ease-in-out infinite alternate}
 .smoke{animation:rise 5s ease-out infinite;fill:#fff;opacity:0}
 .steam{animation:rise 3.6s ease-out infinite;animation-delay:var(--d,0s);opacity:0;fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round}
 .curtainL,.curtainR{animation:sway 6s ease-in-out infinite;transform-box:fill-box}
@@ -51,11 +51,11 @@ footer{padding:2rem 5vw 3rem;font-family:"Geist Mono Variable",monospace;font-si
 .breathe{animation:breathe 3.7s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
 .tail{animation:tail 5.3s ease-in-out infinite;transform-box:fill-box;transform-origin:0% 100%}
 .glow{animation:glow 4s ease-in-out infinite}
-.svgtext{font-family:"Geist Variable",sans-serif;fill:var(--ink)}
+.svgtext{font-family:"Geist Variable",sans-serif;fill:#fff7e6}
 .svgmono{font-family:"Geist Mono Variable",monospace;fill:var(--slate)}
 @keyframes on{from{opacity:0}to{opacity:1}}
 @keyframes twinkle{0%,100%{opacity:.25}50%{opacity:1}}
-@keyframes drift{from{transform:translateX(-40px)}to{transform:translateX(60px)}}
+@keyframes drift{from{transform:translateX(-50px)}to{transform:translateX(70px)}}
 @keyframes rise{0%{opacity:0;transform:translateY(0)}20%{opacity:.7}100%{opacity:0;transform:translateY(-14px)}}
 @keyframes sway{0%,100%{transform:skewX(0)}50%{transform:skewX(2.5deg)}}
 @keyframes breathe{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.06)}}
