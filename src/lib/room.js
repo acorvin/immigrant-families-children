@@ -24,6 +24,13 @@ export function roomMarkup() {
   s += '<path class="line" d="M110 62L106 74" stroke-width="1.6"/><path class="line" d="M110 62L121 56" stroke-width="1"/><g id="secondhand"><path d="M110 62V46" stroke="#c06a85" stroke-width=".6" fill="none"/></g><circle cx="110" cy="62" r="1.4" fill="' + SEP + '"/>';
   s += '<rect class="line" x="146" y="104" width="40" height="4" fill="#c9925f"/><rect class="line" x="150" y="92" width="9" height="12" rx="1" fill="#bcd0dc"/><rect class="line" x="160" y="90" width="8" height="14" rx="1" fill="#f1c6cf"/>';
   s += '<path class="line" d="M172 104V98H184V104Z" fill="#e7a3ad"/><path class="line" d="M178 98Q172 88 176 82Q180 90 178 98ZM178 98Q184 88 182 80Q177 90 178 98Z" fill="#9fb9a6"/>';
+  // a survey form pinned to the wall: three blank rows, revealed one at a time as the camera arrives
+  s += '<g transform="rotate(3 158 51)"><rect class="line" x="139" y="29" width="38" height="46" fill="#fffdf8"/><path class="line" d="M144 37H168" stroke-width="1.1"/>';
+  for (var q = 0; q < 3; q++) {
+    var qy = 45 + q * 9;
+    s += '<g class="askRow"><rect class="line" x="144" y="' + qy + '" width="5" height="5" fill="#fff"/><path class="line" d="M152 ' + (qy + 2.5) + 'H170" stroke-opacity=".6"/></g>';
+  }
+  s += '<circle cx="158" cy="31.5" r="1.7" fill="#c06a85" stroke="' + SEP + '" stroke-width=".4"/></g>';
   // table, child and paper (the child's arm, head and drawing are animated in figures())
   s += '<path class="line" d="M54 190Q54 178 68 178Q82 178 82 190V208H54Z" fill="#9fb9a6"/>';
   s += '<path d="M57 186L55 198" stroke="#9fb9a6" stroke-width="5" stroke-linecap="round" fill="none"/>';

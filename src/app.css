@@ -93,3 +93,4 @@ a{color:var(--slate)}
 .sw.rose.nc{border:1.5px dotted var(--ink)}
 .sw.pale{background:#fbf3e2;border:1.5px solid var(--slate)}
 .frame{position:relative}
+.sw.ask{background:#fffdf8;border-color:var(--sepia)}

@@ -109,6 +109,7 @@
       <div class="card" style={style(2)}>
         <h2>Somebody's making dinner</h2>
         <p>Here's the room behind the glass. A parent is stirring a pot, a child is drawing at the table, and a cat is asleep on the rug.</p>
+        <p>The paper pinned to the wall stands for the American Community Survey, which asks about each person in the homes it surveys. The numbers in this story rest on three of its questions: where each person was born, whether each is a citizen, and whether each has health insurance.</p>
       </div>
     </section>
     <section class="step">
@@ -165,7 +166,7 @@
     <section class="step">
       <div class="card" style={style(7)}>
         <h2>What the data can't show</h2>
-        <p>The curtains are drawn now. A survey like this counts children, where their parents were born, citizenship and insurance, but it can't tell us what a family's evening is like, why they came, or how any one of these children feels about home.</p>
+        <p>The curtains are drawn now. Everything in these numbers came from those three questions about each person, along with the ages and the relationships that tell us who is a child and who is a parent. None of it reaches what a family's evening is like, why they came, or how any one of these children feels about home.</p>
         <p>Each state's estimate comes from a sample, so small states have wider margins of error, and a state is left blank when too few children were sampled to give a reliable figure. The state figures also count only children who live with a parent.</p>
         <p>A difference between two groups, such as the insurance rates, doesn't prove what causes it.</p>
       </div>

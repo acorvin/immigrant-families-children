@@ -9,7 +9,7 @@ The followed window is illustrative. It doesn't represent a real child, and the 
 ## What is data and what is story
 
 - Every number on the page comes from the sources below. Nothing is estimated, interpolated or invented. A state with too few sampled children is shown as missing.
-- The room, the people in it and the wall chart are drawings. The wall chart is a paper copy of the town, so its rose windows are the same 26 in 100 the data gives.
+- The room, the people in it, the cat and the survey form pinned to the wall are drawings. The form's boxes are blank, so the drawing doesn't give anyone an answer.
 - The rose windows sit in a fixed shuffled order, so the drawing doesn't place any real child anywhere.
 - A difference in insurance rates is not proof of its cause, and the page doesn't claim one.
 

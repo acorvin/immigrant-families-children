@@ -13,7 +13,7 @@ const FILLS = ["#ecd9c2", "#d3dfea", "#f1d2d8", "#dfe7d3", "#f4e3b8", "#e4d7ee"]
 const ROOFS = ["#d9a59a", "#9fb4cc", "#c9b08a", "#a9c0ae"];
 
 export function createTown(svg) {
-  var closeL, closeR, nightglow, town = null, windows = [], dWins = [], dText = null, ranks = [], ring = null, roomG = null;
+  var closeL, closeR, nightglow, askRows = [], town = null, windows = [], dWins = [], dText = null, ranks = [], ring = null, roomG = null;
   var last = {};
 
   /* ---------- layout and drawing ---------- */
@@ -161,7 +161,7 @@ export function createTown(svg) {
     clipped.innerHTML = roomMarkup();
     el("rect", { x: -2.5, y: -2.5, width: 225, height: 305, rx: 13, fill: "none", stroke: SEP, "stroke-width": 5 }, roomG);
     el("rect", { x: -9, y: 298, width: 238, height: 9, rx: 3, fill: "#e2d2b4", stroke: SEP, "stroke-width": .8 }, roomG);
-    closeL = clipped.querySelector("#closeL"); closeR = clipped.querySelector("#closeR"); nightglow = clipped.querySelector("#nightglow");
+    askRows = [].slice.call(clipped.querySelectorAll(".askRow")); closeL = clipped.querySelector("#closeL"); closeR = clipped.querySelector("#closeR"); nightglow = clipped.querySelector("#nightglow");
     figures(clipped);
     Array.prototype.forEach.call(svg.querySelectorAll('.line:not([fill])'), function (e) { e.setAttribute('fill', 'none'); });
     last = {};
@@ -193,6 +193,7 @@ export function createTown(svg) {
     var close = ramp((u - 6.45) / .5);
     closeL.setAttribute("transform", "translate(" + (112 * close).toFixed(1) + ",0)");
     closeR.setAttribute("transform", "translate(" + (-112 * close).toFixed(1) + ",0)");
+    askRows.forEach(function (r, k) { r.setAttribute("opacity", ramp((u - 1.45 - .13 * k) / .18).toFixed(3)); });
     nightglow.setAttribute("opacity", (.28 * close).toFixed(3));
     dText.setAttribute("opacity", ramp((u - 4.3) / .5).toFixed(3));
 
