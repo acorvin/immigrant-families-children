@@ -13,7 +13,7 @@ const FILLS = ["#ecd9c2", "#d3dfea", "#f1d2d8", "#dfe7d3", "#f4e3b8", "#e4d7ee"]
 const ROOFS = ["#d9a59a", "#9fb4cc", "#c9b08a", "#a9c0ae"];
 
 export function createTown(svg) {
-  var closeL, closeR, nightglow, town = null, windows = [], dWins = [], dText = null, ranks = [], ring = null, roomG = null;
+  var isNarrow = false, closeL, closeR, nightglow, town = null, windows = [], dWins = [], dText = null, ranks = [], ring = null, roomG = null;
   var last = {};
 
   /* ---------- layout and drawing ---------- */
@@ -41,6 +41,7 @@ export function createTown(svg) {
   }
 
   function build(narrow) {
+    isNarrow = narrow;
     var L = layout(narrow ? 620 : 940);
     var margin = 44, vw = L.width + margin * 2, rnd = randomLcg(.11), order = [];
     select(svg).selectAll("*").remove();
@@ -175,7 +176,7 @@ export function createTown(svg) {
     var fx = town.fx, fy = town.fy, wx = fx + W / 2, wy = fy + H / 2;
     var fit = box({ x0: 0, x1: town.w, y0: 60, y1: town.h }, aspect, 1.02);
     var follow = box({ x0: wx - 80, x1: wx + 80, y0: wy - 95, y1: wy + 95 }, aspect, 1);
-    var room = box({ x0: fx - 3, x1: fx + W + 3, y0: fy - 3, y1: fy + H + 3.5 }, aspect, 1.04);
+    var room = box({ x0: fx - 3, x1: fx + W + 3, y0: fy - (isNarrow ? 100 * W / 220 : 3), y1: fy + H + 3.5 }, aspect, 1.04);
     var curtains = box({ x0: fx - 4, x1: fx + W + 4, y0: fy - 3, y1: fy + H + 3.5 }, aspect, 1.06);
     var dist = box(town.dist, aspect, 1.03);
     return [fit, follow, room, fit, fit, dist, fit, curtains, fit];
