@@ -176,7 +176,7 @@ export function createTown(svg) {
     var fx = town.fx, fy = town.fy, wx = fx + W / 2, wy = fy + H / 2;
     var fit = box({ x0: 0, x1: town.w, y0: 60, y1: town.h }, aspect, 1.02);
     var follow = box({ x0: wx - 80, x1: wx + 80, y0: wy - 95, y1: wy + 95 }, aspect, 1);
-    var room = box({ x0: fx - 3, x1: fx + W + 3, y0: fy - (isNarrow ? 100 * W / 220 : 3), y1: fy + H + 3.5 }, aspect, 1.04);
+    var room = box({ x0: fx - 3, x1: fx + W + 3, y0: fy - 3, y1: fy + H + 3.5 + (isNarrow ? 100 * W / 220 : 0) }, aspect, 1.04);
     var curtains = box({ x0: fx - 4, x1: fx + W + 4, y0: fy - 3, y1: fy + H + 3.5 }, aspect, 1.06);
     var dist = box(town.dist, aspect, 1.03);
     return [fit, follow, room, fit, fit, dist, fit, curtains, fit];

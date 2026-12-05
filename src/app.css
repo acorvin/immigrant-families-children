@@ -93,7 +93,7 @@ a{color:var(--slate)}
 .sw.rose.nc{border:1.5px dotted var(--ink)}
 .sw.pale{background:#fbf3e2;border:1.5px solid var(--slate)}
 .frame{position:relative}
-.asks{position:absolute;left:14px;right:14px;top:12px;display:flex;flex-direction:column;align-items:center;gap:.3rem;pointer-events:none}
+.asks{position:absolute;left:14px;right:14px;bottom:12px;display:flex;flex-direction:column;align-items:center;gap:.3rem;pointer-events:none}
 .asks span{padding:.35rem .95rem;background:rgba(255,255,255,.88);border:1px solid var(--faint);border-radius:999px;font-size:.88rem;color:var(--ink);opacity:0;transform:translateY(5px);transition:opacity .7s,transform .7s}
 .asks.on span{opacity:1;transform:none}
-@media (max-width:1000px){.asks{top:8px;gap:.2rem}.asks span{padding:.2rem .7rem;font-size:.74rem}}
+@media (max-width:1000px){.asks{bottom:8px;gap:.2rem}.asks span{padding:.2rem .7rem;font-size:.74rem}}
