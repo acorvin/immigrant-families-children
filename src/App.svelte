@@ -1,7 +1,7 @@
 <script>
   import { onMount } from 'svelte';
   import { createTown } from './lib/town.js';
-  import { LEGENDS, NATIONAL, STEPS, describe, ramp } from './lib/story.js';
+  import { ASKS, LEGENDS, NATIONAL, STEPS, describe, ramp } from './lib/story.js';
   import STATES from './lib/states.json';
 
   let svgEl, stepsEl;
@@ -83,6 +83,9 @@
   <div class="stage">
     <div class="frame">
       <svg bind:this={svgEl} role="img" aria-label={alt} preserveAspectRatio="xMidYMid meet"></svg>
+      <div class="asks" aria-hidden="true">
+        {#each ASKS as t, k}<span style="opacity:{(ramp((u - 1.45 - .13 * k) / .18) * (1 - ramp((u - 2.5) / .3))).toFixed(3)}">{t}</span>{/each}
+      </div>
       <div class="legend" class:on={legend} aria-hidden="true">
         {#if legend}{#each legend as [cls, text]}<span><i class="sw {cls}"></i>{text}</span>{/each}{/if}
       </div>
@@ -109,7 +112,7 @@
       <div class="card" style={style(2)}>
         <h2>Somebody's making dinner</h2>
         <p>Here's the room behind the glass. A parent is stirring a pot, a child is drawing at the table, and a cat is asleep on the rug.</p>
-        <p>The paper pinned to the wall stands for the American Community Survey, which asks about each person in the homes it surveys. The numbers in this story rest on three of its questions: where each person was born, whether each is a citizen, and whether each has health insurance.</p>
+        <p>Every number in this story comes from the American Community Survey, which asks about each person in the homes it surveys. The numbers rest on three of its questions, and they appear over the window as the camera settles: where each person was born, whether each is a citizen, and whether each has health insurance.</p>
       </div>
     </section>
     <section class="step">

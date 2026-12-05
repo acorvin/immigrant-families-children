@@ -9,7 +9,7 @@ The followed window is illustrative. It doesn't represent a real child, and the 
 ## What is data and what is story
 
 - Every number on the page comes from the sources below. Nothing is estimated, interpolated or invented. A state with too few sampled children is shown as missing.
-- The room, the people in it, the cat and the survey form pinned to the wall are drawings. The form's boxes are blank, so the drawing doesn't give anyone an answer.
+- The room, the people in it and the cat are drawings. They don't stand for any real family.
 - The rose windows sit in a fixed shuffled order, so the drawing doesn't place any real child anywhere.
 - A difference in insurance rates is not proof of its cause, and the page doesn't claim one.
 
