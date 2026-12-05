@@ -108,7 +108,7 @@
     <section class="step">
       <div class="card" style={style(2)}>
         <h2>Somebody's making dinner</h2>
-        <p>Here's the room behind the glass. A parent is stirring a pot, and a kid is drawing at the table. The room, the people and the cat are all imagined, drawn so there's somewhere to look, and none of it comes from a real family.</p>
+        <p>Here's the room behind the glass. A parent is stirring a pot, a kid is drawing at the table, and a cat is asleep on the rug.</p>
       </div>
     </section>
     <section class="step">
