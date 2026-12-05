@@ -2,3 +2,4 @@
 data/raw/pums-2024/*.zip
 __pycache__/
 node_modules/
+data/raw/kff-2026/article-*.html
