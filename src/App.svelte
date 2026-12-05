@@ -102,13 +102,13 @@
     <section class="step">
       <div class="card" style={style(1)}>
         <h2>Let's follow one window</h2>
-        <p>See the thin ring around this one? We'll follow it all the way inside. This window is an illustration and doesn't stand for a real child. We're using it to picture what the numbers look like from inside one home.</p>
+        <p>See the thin ring around this one? We'll follow it all the way inside. This window is an illustration and doesn't stand for a real child. It's there to help picture what the numbers look like from inside one home.</p>
       </div>
     </section>
     <section class="step">
       <div class="card" style={style(2)}>
         <h2>Somebody's making dinner</h2>
-        <p>Here's the room behind the glass. A parent is stirring a pot, and a kid is drawing at the table. We made all of this up so there'd be somewhere to look, and none of it comes from a real family.</p>
+        <p>Here's the room behind the glass. A parent is stirring a pot, and a kid is drawing at the table. The room, the people and the cat are all imagined, drawn so there's somewhere to look, and none of it comes from a real family.</p>
       </div>
     </section>
     <section class="step">
