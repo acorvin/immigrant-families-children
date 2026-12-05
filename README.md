@@ -2,6 +2,8 @@
 
 A scroll-driven story about children in the United States with at least one immigrant parent. A town at dusk has 100 lit windows, and each window stands for one child in every hundred. The reader follows one window from the street into the room behind it, then steps back and changes the town to any state.
 
+**[See the page](https://acorvin.github.io/immigrant-families-children/)**
+
 The followed window is illustrative. It doesn't represent a real child, and the page says so.
 
 ## What is data and what is story
